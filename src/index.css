@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=DM+Mono:wght@400;500&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --ink: #1a1208;
+  --paper: #faf7f2;
+  --gold: #c8933a;
+  --gold-light: #e8b96a;
+  --red: #c0392b;
+  --sage: #3d7a5a;
+  --mist: #e0d8c8;
+  --deep: #2c1810;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Noto Sans SC', sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+  margin: 0;
+}
+
+#root { width: 100%; }
+
+.serif { font-family: 'Noto Serif SC', serif; }
+.mono  { font-family: 'DM Mono', monospace; }
+
+textarea {
+  background: rgba(255,255,255,0.7);
+  border: 1.5px solid var(--mist);
+  border-radius: 6px;
+  font-family: 'Noto Serif SC', serif;
+  font-size: 15px;
+  line-height: 2;
+  color: var(--ink);
+  resize: none;
+  width: 100%;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  padding: 16px;
+}
+textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(200,147,58,0.12);
+}
+
+.recharts-polar-grid-concentric-polygon { stroke: rgba(200,147,58,0.2) !important; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
+.fade-up   { animation: fadeUp 0.5s ease forwards; }
+.fade-up-1 { animation: fadeUp 0.5s 0.08s ease both; }
+.fade-up-2 { animation: fadeUp 0.5s 0.18s ease both; }
+.fade-up-3 { animation: fadeUp 0.5s 0.30s ease both; }
+.fade-up-4 { animation: fadeUp 0.5s 0.44s ease both; }
+.fade-up-5 { animation: fadeUp 0.5s 0.58s ease both; }
+.spin-slow { animation: spin-slow 1.5s linear infinite; }
